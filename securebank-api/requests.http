@@ -1,0 +1,16 @@
+@base = http://localhost:8080
+
+### Salud
+GET {{base}}/api/health
+
+### Clientes ficticios
+GET {{base}}/api/customers
+
+### Búsqueda parametrizada
+GET {{base}}/api/customers/search?name=Ana%20Demo
+
+### Entrada inválida (400)
+POST {{base}}/api/customers
+Content-Type: application/json
+
+{"name":"","email":"incorrecto"}
