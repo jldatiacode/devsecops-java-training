@@ -1,0 +1,15 @@
+target/
+.idea/
+.classpath
+.project
+.settings/
+.env
+.env.*
+!.env.example
+*.log
+reports/
+__pycache__/
+.venv/
+
+.sonar/
+.scannerwork/
